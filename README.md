@@ -190,6 +190,7 @@ Hadoop, Airflow, Snowflake, Databricks, Microsoft Fabric — real-time Power BI 
 | <img src="https://images.credly.com/size/110x110/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="60" alt="CKA Certified Kubernetes Administrator"> | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) | Certified Kubernetes Administrator | **CKA** |
 | <img src="https://credly.com" width="60" alt="HashiCorp Terraform Associate"> | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) | Terraform | **Associate** |
 
+
 </div>
 
 ---
