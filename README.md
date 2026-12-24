@@ -1,31 +1,20 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=0078D4&center=true&vCenter=true&width=900&height=60&lines=Hey+there!+I'm+Shartul+Kumar+%F0%9F%91%8B;%F0%9F%A4%96+AI+Platform+Engineer+%7C+Cloud+Solution+Architect;Multi-Cloud+%26+DevOps+%7C+Data+Engineering+Architect;15%2B+Years+of+Cloud%2C+Platform%2C+DevOps+%26+SRE+Excellence;CKA+%7C+AWS+%7C+Azure+%7C+GCP+Certified+Expert" alt="Shartul Kumar - AI Platform Engineer & Cloud Solution Architect" />
 </p>
+
 <p align="center">
-  <a href="https://linkedin.com/in/shartulkumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:shartul@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a
-  <img src="https://komarev.com/ghpvc/?username=shartulkumar&style=for-the-badge&color=0078D4"/>
-  <img src="https://komarev.com/ghpvc/?username=shartulkumar&style=for-the-badge&color=0078D4"/>
+  <a href="https://www.linkedin.com/in/shartul"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:kumarshartul24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com" alt="Profile Views" />
 </p>
-</p>
-
-
-
-</div>
-
-
-
-
-</div>
-
-
-
 
 ---
 
 ## 👤 About Me
 
-Full-Stack AI Infrastructure Platform Engineer and DevOps Architect. Multi-Cloud Solution Engineer, Data Engineering Architect, SRE Engineer,Data Analytcis Engineer with **15+ years** of experience delivering at the intersection of cloud infrastructure, AI, and data.The expertise lies in Architecting cloud solutions, driving cross-functional team, fromulate DevOps strategies, improving the resiliency, efficiency and  optimizing high performance applications, turning complex infrastructure challenges into competitive advantages for global enterprises. Design and operate production systems that stay up, scale intelligently, and ship faster across AWS, Azure, On-Prem, OpenStack and GCP — spanning Kubernetes-native workloads GitOps-driven CI/CD pipelines, Terraform-orchestrated landing zones, and distributed data platforms built on Snowflake,Fabric,Databricks,and Apache Spark. A Certified Kubernetes Administrator with 10+ cloud certifications, translate deep technical expertise into measurable outcomes: higher availability, faster deployments, lower operational toil, and airtight security posture across GDPR, PCI DSS, and HIPAA frameworks.Currently focused on cloud-native AI platform engineering, GitOps-driven infrastructure, and real-time data architectures that turn operational complexity into a competitive edge.
+Full-Stack AI Infrastructure Platform Engineer and DevOps Architect, Multi-Cloud Solution Engineer, Data Engineering Architect, SRE Engineer, and Data Analytics Engineer with **15+ years** of experience delivering at the intersection of cloud infrastructure, AI, and data. My expertise lies in architecting cloud solutions, driving cross-functional teams, formulating DevOps strategies, improving resiliency and efficiency, and optimizing high-performance applications—turning complex infrastructure challenges into competitive advantages for global enterprises. 
+
+I design and operate production systems that stay up, scale intelligently, and ship faster across AWS, Azure, On-Prem, OpenStack, and GCP—spanning Kubernetes-native workloads, GitOps-driven CI/CD pipelines, Terraform-orchestrated landing zones, and distributed data platforms built on Snowflake, Microsoft Fabric, Databricks, and Apache Spark. As a Certified Kubernetes Administrator with 10+ cloud certifications, I translate deep technical expertise into measurable outcomes: higher availability, faster deployments, lower operational toil, and an airtight security posture across GDPR, PCI DSS, and HIPAA frameworks. Currently focused on cloud-native AI platform engineering, GitOps-driven infrastructure, and real-time data architectures.
 
 ---
 
@@ -37,18 +26,15 @@ Full-Stack AI Infrastructure Platform Engineer and DevOps Architect. Multi-Cloud
 |:---:|:---:|:---:|:---:|
 | **15+ Years** | **AWS · Azure · GCP** | **10+** | **Cisco · Hitachi · Capgemini** |
 
-**Core Areas of Expertise Include**
-
-**Multi-Cloud Architecture & Strategy**: Architecting robust, scalable platforms solution across AWS, Microsoft Azure, and Google Cloud Platform (GCP), with significant experience in Landing Zone Design, Cloud Adoption Frameworks, and leading large-scale DC Migration projects.Containerization & Orchestration: A Certified Kubernetes Administrator (CKA) with hands-on mastery in building, securing, and monitoring managed services (EKS, AKS, GKE) and OpenShift. Proven ability to implement advanced solutions like Multi-Cluster Istio Service Mesh for traffic management and security.
-
-**Infrastructure-as-Code (IaC) & Automation**: Expert-level proficiency in Infrastructure orchestration using Terraform, Pulumi, Cloud Formation, and ARM Templates, alongside configuration management with Puppet/Ansible, driving GitOps maturity and end-to-end automation with Python/Jenkins.
-
-**Cloud Security & Compliance**: Deep knowledge of security provisioning, including Azure Active Directory, IAM, RBAC, and OPA, to ensure compliance with stringent regulatory policies like GDPR, PCI DSS, and HIPAA. Skilled in setting up security controls with AWS WAF, Config, and CloudTrail.
-
-**Resilience and Performance**: Extensive background in HA Design (RPO/RTO), Capacity Planning, Disaster Recovery, and observability tooling (Splunk, NewRelic, DataDog, Dynatrace, Cloud Watch, Prometheus, OpenTelemetry) to provide comprehensive monitoring, logging, and tracing solutions.
-
-
 </div>
+
+**Core Areas of Expertise Include:**
+
+* **Multi-Cloud Architecture & Strategy**: Architecting robust, scalable platform solutions across AWS, Microsoft Azure, and Google Cloud Platform (GCP), with significant experience in Landing Zone Design, Cloud Adoption Frameworks, and leading large-scale DC Migration projects.
+* **Containerization & Orchestration**: Certified Kubernetes Administrator (CKA) with hands-on mastery in building, securing, and monitoring managed services (EKS, AKS, GKE) and OpenShift. Proven ability to implement advanced solutions like Multi-Cluster Istio Service Mesh for traffic management and security.
+* **Infrastructure-as-Code (IaC) & Automation**: Expert-level proficiency in infrastructure orchestration using Terraform, Pulumi, CloudFormation, and ARM Templates, alongside configuration management with Puppet/Ansible, driving GitOps maturity and end-to-end automation with Python/Jenkins.
+* **Cloud Security & Compliance**: Deep knowledge of security provisioning, including Azure Active Directory, IAM, RBAC, and OPA, to ensure compliance with stringent regulatory policies like GDPR, PCI DSS, and HIPAA. Skilled in setting up security controls with AWS WAF, Config, and CloudTrail.
+* **Resilience & Performance**: Extensive background in HA Design (RPO/RTO), Capacity Planning, Disaster Recovery, and observability tooling (Splunk, New Relic, Datadog, Dynatrace, CloudWatch, Prometheus, OpenTelemetry) to provide comprehensive monitoring, logging, and tracing solutions.
 
 ---
 
@@ -58,25 +44,25 @@ Full-Stack AI Infrastructure Platform Engineer and DevOps Architect. Multi-Cloud
 <tr>
 <td valign="top" width="50%">
 
-**☁️ Multi-Cloud Architecture & Strategy**
+**☁️ Multi-Cloud Architecture & Strategy**  
 Robust, scalable platforms across AWS, Azure, and GCP — Landing Zone Design, Cloud Adoption Frameworks, large-scale DC migrations.
 
-**🐳 Containerization & Orchestration**
+**🐳 Containerization & Orchestration**  
 CKA-certified. EKS, AKS, GKE, OpenShift. Multi-cluster Istio Service Mesh for traffic management and zero-trust security.
 
-**🔒 Cloud Security & Compliance**
+**🔒 Cloud Security & Compliance**  
 Azure AD, IAM, RBAC, OPA — GDPR, PCI DSS, HIPAA compliant. AWS WAF, Config, CloudTrail, Audit Manager.
 
 </td>
 <td valign="top" width="50%">
 
-**⚙️ IaC & Automation**
+**⚙️ IaC & Automation**  
 Expert-level Terraform, Pulumi, CloudFormation, ARM Templates, Puppet, Ansible — full GitOps maturity with Python/Jenkins pipelines.
 
-**📊 Resilience & Observability**
+**📊 Resilience & Observability**  
 HA design (RPO/RTO), DR, capacity planning. Splunk, New Relic, Datadog, Dynatrace, CloudWatch, Prometheus, OpenTelemetry.
 
-**🗄️ Data Engineering & Analytics**
+**🗄️ Data Engineering & Analytics**  
 Hadoop, Airflow, Snowflake, Databricks, Microsoft Fabric — real-time Power BI & Tableau dashboards.
 
 </td>
@@ -161,8 +147,9 @@ Hadoop, Airflow, Snowflake, Databricks, Microsoft Fabric — real-time Power BI 
 </div>
 
 ### 🎨 Front-End & Frameworks
+
 <div align="center">
-  
+
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![CSS Modules](https://img.shields.io/badge/CSS%20Modules-000000?style=for-the-badge&logo=css3&logoColor=white)
@@ -171,8 +158,9 @@ Hadoop, Airflow, Snowflake, Databricks, Microsoft Fabric — real-time Power BI 
 </div>
 
 ### ⚙️ Backend & APIs
+
 <div align="center">
-  
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-00599C?style=for-the-badge&logo=rest-api&logoColor=white)
@@ -180,12 +168,14 @@ Hadoop, Airflow, Snowflake, Databricks, Microsoft Fabric — real-time Power BI 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
 </div>
+
+---
 
 ## 🏆 Certifications
 
 <div align="center">
-
 
 | Badge | Provider | Certification | Level |
 |:---:|:---:|---|:---:|
@@ -199,7 +189,6 @@ Hadoop, Airflow, Snowflake, Databricks, Microsoft Fabric — real-time Power BI 
 | <img src="https://images.credly.com/size/110x110/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png" width="60" alt="Google Professional ML Engineer"> | ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white) | Google Professional ML Engineer | **Professional** |
 | <img src="https://images.credly.com/size/110x110/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="60" alt="CKA Certified Kubernetes Administrator"> | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) | Certified Kubernetes Administrator | **CKA** |
 | <img src="https://credly.com" width="60" alt="HashiCorp Terraform Associate"> | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) | Terraform | **Associate** |
-
 
 </div>
 
@@ -217,16 +206,17 @@ Hadoop, Airflow, Snowflake, Databricks, Microsoft Fabric — real-time Power BI 
 <img src="https://github-profile-trophy.vercel.app/?username=kshartul&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=4" alt="GitHub Trophies" />
 
 </div>
+
 ---
 
 ## 🤝 Let's Connect
 
 <div align="center">
-Open to discussing on Cloud and AI Infrastructure Design Challenges, Site Reliability, Big Data Engineering, DevOps Transformations, and Platform Engineering.
+Open to discussing Cloud and AI Infrastructure Design Challenges, Site Reliability, Big Data Engineering, DevOps Transformations, and Platform Engineering.
 <br/>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0078D4&height=120&section=footer&text=Let's+build+something+extraordinary+together!&fontSize=16&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0078D4&height=120&section=footer&text=Let's+build+something+extraordinary+together!&fontSize=16&fontColor=ffffff&animation=fadeIn" alt="Footer Banner" />
 </p>
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shartul)
